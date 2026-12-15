@@ -1,5 +1,13 @@
 # Predicting Food Inspection Failures in Chicago
 
+## 论文复现 · 2022–2025 年滚动测试
+
+[复现说明与分析代码](reports/rolling_inspections/) · [四年模型对比](reports/rolling_inspections/results/table_II.csv) · [名额变化瀑布图](reports/rolling_inspections/results/fig3_reallocation.pdf) · [续期核查](reports/rolling_inspections/results/renewals.csv)
+
+四轮测试覆盖 30,870 次例行检查。按每日 10% 向上取整，981 天共分配 3,536 个优先名额。平滑历史失败率、仅使用检查记录的逻辑回归和完整逻辑回归分别命中 1,250.25、1,349.08 和 1,351 次预期失败检查。加入许可证字段后，21.6% 的名额发生变化，预期命中数净增 1.92 次。
+
+以下保留原项目的 2025 年单年评估和扩展分析。论文中的四年日度比较见上方复现目录。
+
 ## Topic 1 · 全量分析、建模与交付报告
 
 使用芝加哥官方检查与许可历史，预测商户在**指定日期接受 Canvass 例行检查时的 Fail 风险**。本研究已完成全量实验：2019–2022 年训练、2023 年选参／选模型、2024 年校准、2025 年最终测试。主模型是按 2023 年 AP 选定的校准 Logistic Regression（LR）。

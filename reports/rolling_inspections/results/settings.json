@@ -1,0 +1,326 @@
+{
+  "2022": {
+    "13": {
+      "fields": 13,
+      "validation_AP": 0.32902296350265064,
+      "settings": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "slope": 0.9687097915193198,
+      "intercept": -1.1683107165249855
+    },
+    "27": {
+      "fields": 27,
+      "validation_AP": 0.33102995606509455,
+      "settings": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "slope": 0.8087657050703245,
+      "intercept": -1.0611706179949545
+    },
+    "37": {
+      "fields": 37,
+      "validation_AP": 0.3390745919971393,
+      "settings": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "slope": 0.7372608452468536,
+      "intercept": -1.1042706963223878
+    },
+    "29": {
+      "fields": 29,
+      "validation_AP": 0.32844463644655314,
+      "settings": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "slope": 0.7774051176366793,
+      "intercept": -1.0918780802928487
+    },
+    "NoExpiry": {
+      "fields": 37,
+      "validation_AP": 0.3339664939526935,
+      "settings": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "slope": 0.7559123003519467,
+      "intercept": -1.1243044565927232
+    },
+    "LR": {
+      "fields": 39,
+      "validation_AP": 0.3356081180752403,
+      "settings": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "slope": 0.743475094945294,
+      "intercept": -1.1111460679775045
+    },
+    "LightGBM": {
+      "fields": 39,
+      "validation_AP": 0.32967163909172736,
+      "settings": {
+        "num_leaves": 15,
+        "n_estimators": 400,
+        "learning_rate": 0.04,
+        "min_child_samples": 80,
+        "reg_lambda": 10.0,
+        "class_weight": null
+      },
+      "slope": 0.45890653385353736,
+      "intercept": -0.5706974341490181
+    },
+    "Smoothed": {
+      "training_rate": 0.22353927203065135,
+      "prior_strength": 10,
+      "validation_AP": 0.32094979704617577
+    }
+  },
+  "2023": {
+    "13": {
+      "fields": 13,
+      "validation_AP": 0.34336925441802657,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7571995310597248,
+      "intercept": -0.06319275405538852
+    },
+    "27": {
+      "fields": 27,
+      "validation_AP": 0.34837227553310735,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7112191752275219,
+      "intercept": -0.032279520027194815
+    },
+    "37": {
+      "fields": 37,
+      "validation_AP": 0.3522008388948721,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.695692870171972,
+      "intercept": -0.0800320081603643
+    },
+    "29": {
+      "fields": 29,
+      "validation_AP": 0.3507750319398276,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7318021368124511,
+      "intercept": -0.005708050763015701
+    },
+    "NoExpiry": {
+      "fields": 37,
+      "validation_AP": 0.35379810231383446,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.6812171906692644,
+      "intercept": -0.1012934660336582
+    },
+    "LR": {
+      "fields": 39,
+      "validation_AP": 0.3538326992974611,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.6976909387885882,
+      "intercept": -0.06958594756545475
+    },
+    "LightGBM": {
+      "fields": 39,
+      "validation_AP": 0.3278770714232279,
+      "settings": {
+        "num_leaves": 15,
+        "n_estimators": 400,
+        "learning_rate": 0.04,
+        "min_child_samples": 80,
+        "reg_lambda": 10.0,
+        "class_weight": "balanced"
+      },
+      "slope": 0.3907186829217548,
+      "intercept": -0.7704420915086734
+    },
+    "Smoothed": {
+      "training_rate": 0.23536299765807964,
+      "prior_strength": 50,
+      "validation_AP": 0.32297862216684914
+    }
+  },
+  "2024": {
+    "13": {
+      "fields": 13,
+      "validation_AP": 0.34777082763601613,
+      "settings": {
+        "C": 1.0,
+        "class_weight": null
+      },
+      "slope": 0.7883787351259832,
+      "intercept": -0.004243999034628626
+    },
+    "27": {
+      "fields": 27,
+      "validation_AP": 0.35854962463010087,
+      "settings": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "slope": 0.7639834198362097,
+      "intercept": -0.8908770945690063
+    },
+    "37": {
+      "fields": 37,
+      "validation_AP": 0.36253059007288974,
+      "settings": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "slope": 0.7315971047681117,
+      "intercept": -0.9004792316381539
+    },
+    "29": {
+      "fields": 29,
+      "validation_AP": 0.3648353500232544,
+      "settings": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "slope": 0.7717562328428723,
+      "intercept": -0.8859015287335564
+    },
+    "NoExpiry": {
+      "fields": 37,
+      "validation_AP": 0.36459433349234227,
+      "settings": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "slope": 0.7593312244717269,
+      "intercept": -0.8909362316904877
+    },
+    "LR": {
+      "fields": 39,
+      "validation_AP": 0.36683962654020197,
+      "settings": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "slope": 0.7544970936367111,
+      "intercept": -0.8874900626351895
+    },
+    "LightGBM": {
+      "fields": 39,
+      "validation_AP": 0.35826364385723686,
+      "settings": {
+        "num_leaves": 15,
+        "n_estimators": 400,
+        "learning_rate": 0.04,
+        "min_child_samples": 80,
+        "reg_lambda": 10.0,
+        "class_weight": "balanced"
+      },
+      "slope": 0.6594298798964394,
+      "intercept": -0.8369593868762676
+    },
+    "Smoothed": {
+      "training_rate": 0.23848525727500483,
+      "prior_strength": 10,
+      "validation_AP": 0.3331043780413496
+    }
+  },
+  "2025": {
+    "13": {
+      "fields": 13,
+      "validation_AP": 0.36459613224374987,
+      "settings": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "slope": 0.9190912194712092,
+      "intercept": -1.1574467867133316
+    },
+    "27": {
+      "fields": 27,
+      "validation_AP": 0.37507137053959416,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7615207728490482,
+      "intercept": -0.368190229382758
+    },
+    "37": {
+      "fields": 37,
+      "validation_AP": 0.37529998863602854,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7353985916646028,
+      "intercept": -0.3982329722716724
+    },
+    "29": {
+      "fields": 29,
+      "validation_AP": 0.37897423081620185,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7824309712529071,
+      "intercept": -0.3308924515253706
+    },
+    "NoExpiry": {
+      "fields": 37,
+      "validation_AP": 0.3803066323276203,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7625252097430965,
+      "intercept": -0.3507950388940176
+    },
+    "LR": {
+      "fields": 39,
+      "validation_AP": 0.37883007924805334,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7638521818775824,
+      "intercept": -0.3489492018577143
+    },
+    "LightGBM": {
+      "fields": 39,
+      "validation_AP": 0.37806295377990484,
+      "settings": {
+        "num_leaves": 15,
+        "n_estimators": 400,
+        "learning_rate": 0.04,
+        "min_child_samples": 80,
+        "reg_lambda": 10.0,
+        "class_weight": "balanced"
+      },
+      "slope": 0.6569021982308781,
+      "intercept": -1.1235543541651647
+    },
+    "Smoothed": {
+      "training_rate": 0.2467878522412031,
+      "prior_strength": 50,
+      "validation_AP": 0.3525317265084002
+    }
+  }
+}

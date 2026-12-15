@@ -1,0 +1,278 @@
+{
+  "snapshots": {
+    "inspections.parquet": {
+      "sha256": "bc37fc88eb5d5dd199acba36bb310a0787fb70ad92699d498541648a636a1585",
+      "bytes": 6098957
+    },
+    "licenses.parquet": {
+      "sha256": "049431f1501b11314f240afa530acab10c3e571af7c03d24d85744ca82654272",
+      "bytes": 4985210
+    }
+  },
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "pyarrow": "22.0.0",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "selected": {
+    "13": {
+      "fields": 13,
+      "validation_AP": 0.36459613224374987,
+      "settings": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "slope": 0.9190912194712092,
+      "intercept": -1.1574467867133316
+    },
+    "27": {
+      "fields": 27,
+      "validation_AP": 0.37507137053959416,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7615207728490482,
+      "intercept": -0.368190229382758
+    },
+    "37": {
+      "fields": 37,
+      "validation_AP": 0.37529998863602854,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7353985916646028,
+      "intercept": -0.3982329722716724
+    },
+    "29": {
+      "fields": 29,
+      "validation_AP": 0.37897423081620185,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7824309712529071,
+      "intercept": -0.3308924515253706
+    },
+    "NoExpiry": {
+      "fields": 37,
+      "validation_AP": 0.3803066323276203,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7625252097430965,
+      "intercept": -0.3507950388940176
+    },
+    "LR": {
+      "fields": 39,
+      "validation_AP": 0.37883007924805334,
+      "settings": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "slope": 0.7638521818775824,
+      "intercept": -0.3489492018577143
+    },
+    "LightGBM": {
+      "fields": 39,
+      "validation_AP": 0.37806295377990484,
+      "settings": {
+        "num_leaves": 15,
+        "n_estimators": 400,
+        "learning_rate": 0.04,
+        "min_child_samples": 80,
+        "reg_lambda": 10.0,
+        "class_weight": "balanced"
+      },
+      "slope": 0.6569021982308781,
+      "intercept": -1.1235543541651647
+    },
+    "Smoothed": {
+      "training_rate": 0.2467878522412031,
+      "prior_strength": 50,
+      "validation_AP": 0.3525317265084002
+    }
+  },
+  "test_visits": 8363,
+  "establishments": 8028,
+  "days": 245,
+  "seed": 20261119,
+  "entity_draws": 500,
+  "day_draws": 10000,
+  "week_draws": 10000,
+  "shap_max_probability_error": 4.996003610813204e-16,
+  "daily": {
+    "LR - Rule B": {
+      "estimate": 33.89285714285715,
+      "ci95": [
+        4.225119047619048,
+        64.13648809523808
+      ]
+    },
+    "LR - Smoothed": {
+      "estimate": 23.333333333333336,
+      "ci95": [
+        -3.004166666666663,
+        50.5
+      ]
+    },
+    "LR - 29": {
+      "estimate": 9.0,
+      "ci95": [
+        -6.0,
+        25.0
+      ]
+    },
+    "29 - Smoothed": {
+      "estimate": 14.333333333333336,
+      "ci95": [
+        -11.67083333333333,
+        41.83333333333333
+      ]
+    },
+    "LightGBM - LR": {
+      "estimate": 16.0,
+      "ci95": [
+        -9.0,
+        41.0
+      ]
+    },
+    "37 - 27": {
+      "estimate": 8.0,
+      "ci95": [
+        -8.0,
+        24.0
+      ]
+    },
+    "LR - 13": {
+      "estimate": 9.333333333333332,
+      "ci95": [
+        -11.0,
+        30.0
+      ]
+    },
+    "LR - NoExpiry": {
+      "estimate": 8.0,
+      "ci95": [
+        -3.0,
+        19.0
+      ]
+    },
+    "NoExpiry - 29": {
+      "estimate": 1.0,
+      "ci95": [
+        -16.0,
+        18.0
+      ]
+    },
+    "LR - 29 at 5%": {
+      "estimate": 13.0,
+      "ci95": [
+        -2.0,
+        27.0
+      ]
+    },
+    "LR - Smoothed at 5%": {
+      "estimate": 18.5,
+      "ci95": [
+        -2.999999999999999,
+        40.333333333333336
+      ]
+    },
+    "LR - 29 at 20%": {
+      "estimate": -1.0,
+      "ci95": [
+        -21.0,
+        18.0
+      ]
+    },
+    "LR - Smoothed at 20%": {
+      "estimate": 18.083333333333336,
+      "ci95": [
+        -16.083333333333332,
+        53.333333333333336
+      ]
+    }
+  },
+  "pooled": {
+    "annual_precision": {
+      "estimate": 0.36200716845878134,
+      "ci95": [
+        0.32913298971139765,
+        0.39750298329355604
+      ]
+    },
+    "LR_AP": {
+      "estimate": 0.3145662333646357,
+      "ci95": [
+        0.2968293812269703,
+        0.335166342697542
+      ]
+    },
+    "LightGBM_minus_LR_AP": {
+      "estimate": 0.0069249693051153804,
+      "ci95": [
+        -0.0034422589353866355,
+        0.0164466357053361
+      ]
+    },
+    "license_increment_AP": {
+      "estimate": 0.00297453519284796,
+      "ci95": [
+        -0.001897985755738221,
+        0.007708767995028829
+      ]
+    },
+    "LR_minus_smoothed_AP": {
+      "estimate": 0.02184447588244759,
+      "ci95": [
+        0.010906309597027656,
+        0.03351628943779352
+      ]
+    },
+    "matched_license_AP": {
+      "estimate": 0.0013538762414681549,
+      "ci95": [
+        -0.003626232875497735,
+        0.006003489102341889
+      ]
+    },
+    "after_minus_within_precision_pp": {
+      "estimate": 3.992869875222821,
+      "ci95": [
+        -5.419702986898216,
+        13.646452414109534
+      ]
+    }
+  },
+  "calibration": {
+    "LR": {
+      "ece": {
+        "raw": 0.026123881102076172,
+        "calibrated": 0.02095406962123336
+      },
+      "raw_Brier": 0.16953145564545374,
+      "calibrated_Brier": 0.1685126886652378,
+      "raw_mean": 0.24702910706917314,
+      "calibrated_mean": 0.22989411702939566
+    },
+    "LightGBM": {
+      "ece": {
+        "raw": 0.22436121004049706,
+        "calibrated": 0.018185770273653392
+      },
+      "raw_Brier": 0.22083075127003216,
+      "calibrated_Brier": 0.16812937211843754,
+      "raw_mean": 0.4498783689547623,
+      "calibrated_mean": 0.226518013623962
+    }
+  }
+}
